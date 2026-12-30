@@ -1,0 +1,19 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.wrapper { width: 1080px; }
+section { width: 780px; }
+header { width: 230px; }
+footer { width: 230px; }
+table { font-size: 14px; }
+section img { width: 100%; }
+
+@media print, screen and (max-width: 1120px) {
+  .wrapper, header, section, footer { width: auto; }
+}
+
+@media print, screen and (max-width: 720px) {
+  table { display: block; overflow-x: auto; }
+}
